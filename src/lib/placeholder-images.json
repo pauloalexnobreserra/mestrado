@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-amazonia",
+      "description": "Uma vista panorâmica da floresta amazônica ao nascer do sol.",
+      "imageUrl": "https://picsum.photos/seed/amazonia1/1080/720",
+      "imageHint": "amazon rainforest"
+    },
+    {
+      "id": "avatar-curumim",
+      "description": "Retrato realista e fidedigno de um menino indígena da Amazônia, com pinturas faciais tradicionais laranjas, adereços de palha no cabelo, colar de contas, sorrindo e segurando um objeto de madeira tradicional, com floresta e um boto-cor-de-rosa no rio ao fundo.",
+      "imageUrl": "https://picsum.photos/seed/curumim_realista_v5/400/400",
+      "imageHint": "indigenous child amazon pink dolphin"
+    },
+    {
+      "id": "avatar-yara",
+      "description": "Retrato de uma mulher indígena sábia, com traços fortes e olhar profundo.",
+      "imageUrl": "https://picsum.photos/seed/yara_v3/400/400",
+      "imageHint": "indigenous woman wise"
+    },
+    {
+      "id": "avatar-boto",
+      "description": "Retrato de um chef brasileiro carismático em um ambiente de cozinha rústica.",
+      "imageUrl": "https://picsum.photos/seed/boto_v3/400/400",
+      "imageHint": "chef cooking rustic kitchen"
+    },
+    {
+      "id": "tapioca-regional",
+      "description": "Tapioca recheada típica do Amazonas em prato de cerâmica.",
+      "imageUrl": "https://picsum.photos/seed/tapioca_regional/600/400",
+      "imageHint": "tapioca breakfast"
+    },
+    {
+      "id": "tucuma-fruit",
+      "description": "Fruto de tucumã lascado exibindo sua polpa laranja.",
+      "imageUrl": "https://picsum.photos/seed/tucuma_fruit_v2/600/400",
+      "imageHint": "tucuma fruit"
+    },
+    {
+      "id": "queijo-coalho-assado",
+      "description": "Queijo coalho grelhado e dourado.",
+      "imageUrl": "https://picsum.photos/seed/coalho_cheese/600/400",
+      "imageHint": "grilled cheese"
+    },
+    {
+      "id": "brazil-nuts",
+      "description": "Castanhas-do-pará em uma tigela.",
+      "imageUrl": "https://picsum.photos/seed/nuts2/600/400",
+      "imageHint": "brazil nuts"
+    },
+    {
+      "id": "cuscuz-tradicional",
+      "description": "Cuscuz de milho amarelo no vapor.",
+      "imageUrl": "https://picsum.photos/seed/cuscuz_milho/600/400",
+      "imageHint": "couscous breakfast"
+    },
+    {
+      "id": "banana-pacova-cozida",
+      "description": "Bananas pacovã cozidas e cortadas.",
+      "imageUrl": "https://picsum.photos/seed/pacova_banana/600/400",
+      "imageHint": "cooked banana"
+    },
+    {
+      "id": "pupunha-cooked",
+      "description": "Pupunhas cozidas em uma cesta.",
+      "imageUrl": "https://picsum.photos/seed/pupunha2/600/400",
+      "imageHint": "peach palm"
+    },
+    {
+      "id": "acai-bowl",
+      "description": "Uma tigela de açaí puro tradicional.",
+      "imageUrl": "https://picsum.photos/seed/acai_puro/600/400",
+      "imageHint": "acai puree"
+    }
+  ]
+}

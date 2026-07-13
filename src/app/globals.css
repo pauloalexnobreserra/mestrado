@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Paleta Vermelha Amazônica (Inspirada no Boi Garantido e Urucum) */
+    --background: 0 10% 98%;
+    --foreground: 0 50% 5%;
+    --card: 0 10% 99% / 0.9;
+    --card-foreground: 0 50% 10%;
+    --popover: 0 10% 99%;
+    --popover-foreground: 0 50% 10%;
+    --primary: 0 72% 40%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 20% 94%;
+    --secondary-foreground: 0 50% 15%;
+    --muted: 0 10% 92%;
+    --muted-foreground: 0 20% 40%;
+    --accent: 35 90% 50%;
+    --accent-foreground: 0 50% 5%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 10% 88%;
+    --input: 0 10% 92%;
+    --ring: 0 72% 40%;
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 50% 8%;
+    --sidebar-foreground: 0 10% 95%;
+    --sidebar-primary: 0 72% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 60% 15%;
+    --sidebar-accent-foreground: 0 10% 98%;
+    --sidebar-border: 0 50% 12%;
+    --sidebar-ring: 0 72% 50%;
+  }
+  .dark {
+    --background: 0 50% 5%;
+    --foreground: 0 10% 95%;
+    --card: 0 50% 8% / 0.8;
+    --card-foreground: 0 10% 95%;
+    --popover: 0 50% 8%;
+    --popover-foreground: 0 10% 95%;
+    --primary: 0 70% 55%;
+    --primary-foreground: 0 50% 5%;
+    --secondary: 0 30% 15%;
+    --secondary-foreground: 0 40% 90%;
+    --muted: 0 30% 20%;
+    --muted-foreground: 0 10% 70%;
+    --accent: 35 90% 55%;
+    --accent-foreground: 0 50% 5%;
+    --border: 0 30% 20%;
+    --input: 0 30% 20%;
+    --ring: 0 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    
+    /* Marca d'água cultural (Garantido e Caprichoso) */
+    background-image: 
+      linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94)),
+      url("data:image/svg+xml,%3Csvg width='240' height='240' viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3C!-- Coração Garantido --%3E%3Cpath d='M40 50 C 30 30, 60 30, 40 60 C 20 30, 50 30, 40 50' fill='%23b40000' opacity='0.04'/%3E%3C!-- Estrela Caprichoso --%3E%3Cpath d='M180 60 L 184 70 L 195 70 L 186 78 L 190 88 L 180 82 L 170 88 L 174 78 L 165 70 L 176 70 Z' fill='%230032b4' opacity='0.03'/%3E%3C!-- Grafismos e Texturas --%3E%3Cpath d='M20 220 Q 120 180, 220 220' fill='none' stroke='%23b40000' stroke-width='0.5' opacity='0.05'/%3E%3Ccircle cx='120' cy='120' r='1' fill='%23b40000' opacity='0.05'/%3E%3Ctext x='115' y='200' font-family='serif' font-size='12' fill='%23b40000' opacity='0.03'%3E♥%3C/text%3E%3Ctext x='50' y='150' font-family='serif' font-size='10' fill='%230032b4' opacity='0.02'%3E★%3C/text%3E%3C/svg%3E");
+    background-attachment: fixed;
+    background-size: 240px 240px;
+  }
+}
+
+.font-headline {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.glass-card {
+  @apply backdrop-blur-md bg-card/95 border-white/20 shadow-xl;
+}
